@@ -16,7 +16,7 @@ A Jupyter Notebook implementation of a parallel LLM **Essay Evaluator** built wi
 
 1. Install dependencies:
    ```bash
-   pip install langgraph langchain-google-genai python-dotenv pydantic ipykernel
+   pip install -r requirements.txt
    ```
 2. Copy `.env.example` to `.env` and add your Gemini API key:
    ```bash
